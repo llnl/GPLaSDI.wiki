@@ -4,7 +4,7 @@ We follow the instruction from this LC CZ confluence [page](https://lc.llnl.gov/
 
 2. Install prerequisites and GPLaSDI, according to the instructions from `README.md`.
 
-3. In order to use this OpenCE 1.9.1 environment A variation of [JupyterHub and Jupyter Notebook](https://lc.llnl.gov/confluence/display/LC/JupyterHub+and+Jupyter+Notebook)
+3. In order to use this OpenCE 1.9.1 environment in jupyter notebook, we follow a variation of [JupyterHub and Jupyter Notebook](https://lc.llnl.gov/confluence/display/LC/JupyterHub+and+Jupyter+Notebook)
 ```
 # save absolute path to your opence environment
 OPENCE_PATH=/absolute/path/to/your/opence/environment
